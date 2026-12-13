@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supriya KC - Student Profile</title>
+</head>
+
+<body>
+
+    <header id="top">
+        <h1>Supriya KC</h1>
+        <p>Computer Engineering student.</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a> |
+        <a href="#education">Education</a> |
+        <a href="#interests">Interests</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <hr>
+
+    <main>
+
+        <section id="about">
+            <h2>About Me</h2>
+
+            <img src="images/sups.jpg"
+                 alt="pfp"
+                 width="125">
+
+            <p>
+                I am a 3rd year Computer Engineering student
+                currently pursuing my bachelor's degree
+                at Advanced College of Engineering and Management.
+                I enjoy learning new technologies and improving
+                my technical and programming skills.
+            </p>
+
+            <p>
+                In my free time, I enjoy watching movies,
+                exploring creative activities and trying
+                out new experiences.
+            </p>
+        </section>
+
+        <hr>
+
+        <section id="education">
+            <h2>Education</h2>
+
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Level</th>
+                        <th>Institution</th>
+                        <th>Year</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Bachelor</td>
+                        <td>Advanced College of Engineering and Management</td>
+                        <td>2024 - Present</td>
+                    </tr>
+
+                    <tr>
+                        <td>+2 Science</td>
+                        <td>St. Xavier's College</td>
+                        <td>2021 - 2023</td>
+                    </tr>
+
+                    <tr>
+                        <td>SEE</td>
+                        <td>Laboratory Secondary School</td>
+                        <td>2020</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <section id="interests">
+            <h2>Interests and Goals</h2>
+
+            <h3>My Hobbies</h3>
+
+            <ul>
+                <li>Watching movies</li>
+                <li>Playing bowling</li>
+                <li>Creating nail arts</li>
+                <li>Riding</li>
+            </ul>
+
+            <h3>My Goals This Semester</h3>
+
+            <ol>
+                <li>Improve my programming and problem-solving skills.</li>
+                <li>Explore new technologies and learn something new every day.</li>
+                <li>Maintain a healthy balance between academics and personal interests.</li>
+            </ol>
+        </section>
+
+        <hr>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form action="#" method="post">
+
+                <label for="fullname">Full name:</label>
+                <input type="text"
+                       id="fullname"
+                       name="fullname"
+                       required>
+
+                <br><br>
+
+                <label for="email">Email:</label>
+                <input type="email"
+                       id="email"
+                       name="email"
+                       required>
+
+                <br><br>
+
+                <label for="phone">Phone (10 digits):</label>
+                <input type="tel"
+                       id="phone"
+                       name="phone"
+                       pattern="[0-9]{10}"
+                       maxlength="10"
+                       required>
+
+                <br><br>
+
+                <fieldset>
+                    <legend>Gender</legend>
+
+                    <input type="radio"
+                           id="male"
+                           name="gender"
+                           value="Male"
+                           required>
+                    <label for="male">Male</label>
+
+                    <input type="radio"
+                           id="female"
+                           name="gender"
+                           value="Female">
+                    <label for="female">Female</label>
+
+                    <input type="radio"
+                           id="other"
+                           name="gender"
+                           value="Other">
+                    <label for="other">Other</label>
+                </fieldset>
+
+                <br>
+
+                <label for="program">Program:</label>
+
+                <select id="program" name="program" required>
+                    <option value="">-- Select --</option>
+                    <option value="Computer Engineering">Computer Engineering</option>
+                    <option value="BCA">BCA</option>
+                    <option value="BSc CSIT">BSc CSIT</option>
+                    <option value="BIT">BIT</option>
+                </select>
+
+                <br><br>
+
+                <fieldset>
+                    <legend>Interests</legend>
+
+                    <input type="checkbox"
+                           id="web"
+                           name="interests"
+                           value="Web Development">
+                    <label for="web">Web development</label>
+
+                    <input type="checkbox"
+                           id="ai"
+                           name="interests"
+                           value="AI">
+                    <label for="ai">AI</label>
+
+                    <input type="checkbox"
+                           id="networks"
+                           name="interests"
+                           value="Networks">
+                    <label for="networks">Networks</label>
+                </fieldset>
+
+                <br>
+
+                <label for="message">Message:</label>
+                <br>
+
+                <textarea id="message"
+                          name="message"
+                          rows="5"
+                          cols="30"></textarea>
+
+                <br><br>
+
+                <input type="submit" value="Send">
+
+            </form>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 Supriya KC | <a href="#top">Back to top</a></p>
+    </footer>
+
+</body>
+</html>

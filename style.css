@@ -1,91 +1,105 @@
-/* Applies the same box sizing to all elements */
+```css
+/* Applies consistent sizing and smooth scrolling */
 * {
     box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
-/* Sets the overall font, background and spacing of the page */
+/* Sets the overall page background and font */
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f2f4f8;
-    color: #333;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #fbf4e8;
+    color: #49333c;
     margin: 0;
-    padding: 25px;
+    padding: 30px;
     font-size: 14px;
+    line-height: 1.6;
 }
 
-/* Creates the dark blue heading section */
+/* Creates a deep berry header */
 header {
-    background-color: #203c60;
-    color: white;
+    background-color: #71364f;
+    color: #fffaf2;
     text-align: center;
-    padding: 22px;
-    border-radius: 4px 4px 0 0;
+    padding: 28px 20px;
+    border-radius: 10px 10px 0 0;
 }
 
-/* Adjusts the heading and description inside the header */
+/* Highlights the profile name */
 header h1 {
-    margin: 0 0 10px;
-    font-size: 27px;
+    margin: 0 0 8px;
+    font-size: 30px;
+    letter-spacing: 1px;
+    font-weight: 700;
 }
 
+/* Styles the short introduction */
 header p {
     margin: 0;
-    font-size: 13px;
+    font-size: 14px;
+    color: #f2dce2;
 }
 
-/* Places the navigation links in the center of the blue bar */
+/* Creates a matching navigation bar */
 nav {
-    background-color: #203c60;
+    background-color: #71364f;
     text-align: center;
-    padding: 12px;
+    padding: 14px;
+    border-top: 1px solid #a66c7f;
+    border-radius: 0 0 8px 8px;
 }
 
-/* Styles the navigation links and removes their underline */
+/* Styles the navigation links */
 nav a {
-    color: white;
+    color: #fffaf2;
     text-decoration: none;
-    margin: 0 15px;
-    font-size: 13px;
+    margin: 0 16px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s;
 }
 
-/* Changes the link color when the mouse is placed over it */
+/* Changes link color when hovered */
 nav a:hover {
-    color: #a9c8ed;
+    color: #f5d77e;
 }
 
-/* Divides the main content into two equal columns */
+/* Arranges the page into two equal columns */
 main {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 20px;
+    gap: 24px;
     align-items: start;
 }
 
-/* Gives each section a white background and separate card appearance */
+/* Gives each section a soft white background */
 section {
-    background-color: white;
-    padding: 18px;
-    margin-bottom: 18px;
-    border: 1px solid #dce2e9;
-    border-radius: 4px;
+    background-color: #fffdf8;
+    padding: 22px;
+    margin-bottom: 20px;
+    border: 1px solid #ead9d5;
+    border-radius: 9px;
+    box-shadow: 0 3px 12px rgba(113, 54, 79, 0.08);
 }
 
-/* Styles all section headings using the same blue color */
+/* Styles the main section headings */
 h2 {
-    color: #203c60;
-    font-size: 19px;
+    color: #71364f;
+    font-size: 21px;
     margin-top: 0;
     margin-bottom: 18px;
+    font-weight: 700;
 }
 
-/* Makes the smaller headings consistent with the page theme */
+/* Styles the smaller headings */
 h3 {
-    color: #203c60;
-    font-size: 15px;
-    margin-top: 20px;
+    color: #a05c55;
+    font-size: 16px;
+    margin-top: 18px;
+    margin-bottom: 10px;
 }
 
-/* Makes the profile picture circular and keeps the image properly fitted */
+/* Makes the profile picture circular */
 #about img {
     width: 125px;
     height: 125px;
@@ -93,45 +107,69 @@ h3 {
     object-fit: cover;
     display: block;
     margin-bottom: 15px;
+    border: 4px solid #f1dfb4;
 }
 
-/* Makes the education table fill the available section width */
+/* Improves paragraph readability */
+section p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Makes the education table fill its section */
 table {
     width: 100%;
     border-collapse: collapse;
     font-size: 13px;
 }
 
-/* Gives the table heading a dark blue background */
+/* Gives the table heading a berry background */
 th {
-    background-color: #203c60;
-    color: white;
+    background-color: #71364f;
+    color: #fffaf2;
     text-align: left;
+    font-weight: 600;
 }
 
-/* Adds spacing and borders to all table cells */
+/* Adds spacing and borders to table cells */
 th, td {
-    padding: 10px;
-    border: 1px solid #cbd3dd;
+    padding: 11px;
+    border: 1px solid #ead9d5;
 }
 
-/* Arranges hobbies and semester goals side by side */
+/* Adds a light yellow shade to alternate rows */
+tbody tr:nth-child(even) {
+    background-color: #fbf2dc;
+}
+
+/* Highlights table rows when hovered */
+tbody tr:hover {
+    background-color: #f4e4bd;
+}
+
+/* Places hobbies and goals side by side */
 #interests {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 10px;
+    gap: 15px;
 }
 
-/* Makes the main interests heading cover both columns */
+/* Makes the interests heading cover both columns */
 #interests h2 {
     grid-column: 1 / -1;
 }
 
-/* Adds spacing between the items in both lists */
+/* Improves spacing inside both lists */
 #interests ul,
 #interests ol {
     padding-left: 20px;
-    line-height: 1.8;
+    line-height: 1.9;
+    font-size: 13px;
+}
+
+/* Changes list item color when hovered */
+#interests li:hover {
+    color: #a05c55;
 }
 
 /* Places the contact form in the right column */
@@ -140,94 +178,135 @@ th, td {
     grid-row: 1;
 }
 
-/* Adds space below the labels in the contact form */
+/* Styles the form labels */
 form label {
     display: inline-block;
     margin-bottom: 6px;
+    color: #49333c;
+    font-size: 13px;
+    font-weight: 500;
 }
 
-/* Gives the text fields, dropdown and message box a consistent appearance */
+/* Gives all form fields a consistent appearance */
 form input[type="text"],
 form input[type="email"],
 form input[type="tel"],
 form select,
 form textarea {
     width: 100%;
-    padding: 9px;
-    border: 1px solid #cbd3dd;
-    border-radius: 4px;
-    margin-bottom: 12px;
-    font-family: Arial, sans-serif;
+    padding: 11px;
+    border: 1px solid #dfc8c9;
+    border-radius: 6px;
+    margin-bottom: 13px;
+    font-family: inherit;
+    font-size: 13px;
+    background-color: #fffaf4;
+    color: #49333c;
+    outline: none;
 }
 
-/* Adds borders and spacing around the radio buttons and checkboxes */
+/* Highlights the field currently being used */
+form input:focus,
+form select:focus,
+form textarea:focus {
+    border-color: #a05c55;
+    box-shadow: 0 0 5px rgba(160, 92, 85, 0.2);
+}
+
+/* Styles the grouped radio buttons and checkboxes */
 fieldset {
-    border: 1px solid #cbd3dd;
-    padding: 10px;
+    border: 1px solid #dfc8c9;
+    border-radius: 6px;
+    padding: 12px;
     margin-bottom: 15px;
+    background-color: #fffaf4;
 }
 
-/* Styles the labels of the grouped form options */
+/* Styles the group headings */
 legend {
-    color: #203c60;
+    color: #71364f;
+    font-size: 13px;
+    font-weight: 600;
 }
 
+/* Changes the color of selected form options */
 form input[type="radio"],
 form input[type="checkbox"] {
     margin-left: 5px;
+    accent-color: #71364f;
 }
 
-/* Styles the send button with the same blue used in the header */
+/* Creates a berry-colored send button */
 form input[type="submit"] {
-    background-color: #203c60;
-    color: white;
+    background-color: #71364f;
+    color: #fffaf2;
     border: none;
-    padding: 10px 22px;
-    border-radius: 4px;
+    padding: 11px 25px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
     cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
 }
 
-/* Changes the button color when the mouse moves over it */
+/* Adds a hover effect to the send button */
 form input[type="submit"]:hover {
-    background-color: #345d89;
+    background-color: #a05c55;
+    transform: translateY(-2px);
 }
 
-/* Creates a light blue footer and centers its content */
+/* Creates a warm yellow footer */
 footer {
-    background-color: #dce6f5;
+    background-color: #f3dfaa;
     text-align: center;
-    padding: 15px;
-    margin-top: 20px;
-    color: #203c60;
+    padding: 18px;
+    margin-top: 22px;
+    color: #71364f;
+    border-radius: 8px;
+    font-size: 13px;
 }
 
-/* Changes the footer link color to match the page theme */
+/* Styles the footer link */
 footer a {
-    color: #203c60;
+    color: #71364f;
+    font-weight: 600;
+    text-decoration: none;
 }
 
-/* Adjusts the layout for smaller screens such as mobile phones */
+/* Underlines the footer link when hovered */
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Adjusts the layout for smaller screens */
 @media screen and (max-width: 700px) {
 
-    /* Reduces the outer spacing on smaller screens */
+    /* Reduces page spacing on mobile */
     body {
-        padding: 10px;
+        padding: 12px;
     }
 
-    /* Changes the two-column layout into a single column */
+    /* Stacks the two columns vertically */
     main {
         grid-template-columns: 1fr;
+        gap: 10px;
     }
 
-    /* Places the contact form below the other sections */
+    /* Moves the contact form below the profile */
     #contact {
         grid-column: 1;
         grid-row: auto;
     }
 
-    /* Reduces the space between navigation links */
+    /* Reduces navigation spacing */
     nav a {
-        margin: 0 5px;
+        margin: 0 6px;
+        font-size: 12px;
+    }
+
+    /* Reduces card padding on smaller screens */
+    section {
+        padding: 15px;
     }
 }
 ```

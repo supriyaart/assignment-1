@@ -1,51 +1,233 @@
+/* Applies the same box sizing to all elements */
+* {
+    box-sizing: border-box;
+}
 
+/* Sets the overall font, background and spacing of the page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f8;
+    color: #333;
+    margin: 0;
+    padding: 25px;
+    font-size: 14px;
+}
+
+/* Creates the dark blue heading section */
+header {
+    background-color: #203c60;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    border-radius: 4px 4px 0 0;
+}
+
+/* Adjusts the heading and description inside the header */
+header h1 {
+    margin: 0 0 10px;
+    font-size: 27px;
+}
+
+header p {
+    margin: 0;
+    font-size: 13px;
+}
+
+/* Places the navigation links in the center of the blue bar */
+nav {
+    background-color: #203c60;
+    text-align: center;
+    padding: 12px;
+}
+
+/* Styles the navigation links and removes their underline */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 13px;
+}
+
+/* Changes the link color when the mouse is placed over it */
+nav a:hover {
+    color: #a9c8ed;
+}
+
+/* Divides the main content into two equal columns */
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+/* Gives each section a white background and separate card appearance */
+section {
+    background-color: white;
+    padding: 18px;
+    margin-bottom: 18px;
+    border: 1px solid #dce2e9;
+    border-radius: 4px;
+}
+
+/* Styles all section headings using the same blue color */
+h2 {
+    color: #203c60;
+    font-size: 19px;
+    margin-top: 0;
+    margin-bottom: 18px;
+}
+
+/* Makes the smaller headings consistent with the page theme */
+h3 {
+    color: #203c60;
+    font-size: 15px;
+    margin-top: 20px;
+}
+
+/* Makes the profile picture circular and keeps the image properly fitted */
+#about img {
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 15px;
+}
+
+/* Makes the education table fill the available section width */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+/* Gives the table heading a dark blue background */
+th {
+    background-color: #203c60;
+    color: white;
+    text-align: left;
+}
+
+/* Adds spacing and borders to all table cells */
+th, td {
+    padding: 10px;
+    border: 1px solid #cbd3dd;
+}
+
+/* Arranges hobbies and semester goals side by side */
+#interests {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+/* Makes the main interests heading cover both columns */
+#interests h2 {
+    grid-column: 1 / -1;
+}
+
+/* Adds spacing between the items in both lists */
+#interests ul,
+#interests ol {
+    padding-left: 20px;
+    line-height: 1.8;
+}
+
+/* Places the contact form in the right column */
+#contact {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+/* Adds space below the labels in the contact form */
+form label {
+    display: inline-block;
+    margin-bottom: 6px;
+}
+
+/* Gives the text fields, dropdown and message box a consistent appearance */
+form input[type="text"],
+form input[type="email"],
+form input[type="tel"],
+form select,
+form textarea {
+    width: 100%;
+    padding: 9px;
+    border: 1px solid #cbd3dd;
+    border-radius: 4px;
+    margin-bottom: 12px;
+    font-family: Arial, sans-serif;
+}
+
+/* Adds borders and spacing around the radio buttons and checkboxes */
+fieldset {
+    border: 1px solid #cbd3dd;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+/* Styles the labels of the grouped form options */
+legend {
+    color: #203c60;
+}
+
+form input[type="radio"],
+form input[type="checkbox"] {
+    margin-left: 5px;
+}
+
+/* Styles the send button with the same blue used in the header */
+form input[type="submit"] {
+    background-color: #203c60;
+    color: white;
     border: none;
-    border-radius: 6px;
-    padding: 10px 24px;
-    font-size: 16px;
+    padding: 10px 22px;
+    border-radius: 4px;
     cursor: pointer;
 }
 
-/* Gives the Send button a different colour on hover */
-.send-button:hover {
-    background-color: #386a9b;
+/* Changes the button color when the mouse moves over it */
+form input[type="submit"]:hover {
+    background-color: #345d89;
 }
 
-/* Styles the footer and its link */
+/* Creates a light blue footer and centers its content */
 footer {
+    background-color: #dce6f5;
     text-align: center;
-    padding: 12px 20px 24px;
-    color: #596575;
+    padding: 15px;
+    margin-top: 20px;
+    color: #203c60;
 }
 
+/* Changes the footer link color to match the page theme */
 footer a {
-    color: #243b55;
-    text-decoration: none;
+    color: #203c60;
 }
 
-footer a:hover {
-    text-decoration: underline;
-}
+/* Adjusts the layout for smaller screens such as mobile phones */
+@media screen and (max-width: 700px) {
 
-/* Removes the old horizontal separators because the sections are cards */
-main + hr {
-    display: none;
-}
+    /* Reduces the outer spacing on smaller screens */
+    body {
+        padding: 10px;
+    }
 
-/* Adjusts spacing and table text for smaller screens */
-@media (max-width: 600px) {
+    /* Changes the two-column layout into a single column */
     main {
-        margin: 18px auto;
-        padding: 0 12px;
+        grid-template-columns: 1fr;
     }
 
-    section {
-        padding: 18px;
+    /* Places the contact form below the other sections */
+    #contact {
+        grid-column: 1;
+        grid-row: auto;
     }
 
-    table {
-        font-size: 14px;
+    /* Reduces the space between navigation links */
+    nav a {
+        margin: 0 5px;
     }
-
-    th, td {
-        padding: 8px;
+}
+```

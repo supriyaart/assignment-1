@@ -1,0 +1,51 @@
+
+    border: none;
+    border-radius: 6px;
+    padding: 10px 24px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Gives the Send button a different colour on hover */
+.send-button:hover {
+    background-color: #386a9b;
+}
+
+/* Styles the footer and its link */
+footer {
+    text-align: center;
+    padding: 12px 20px 24px;
+    color: #596575;
+}
+
+footer a {
+    color: #243b55;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Removes the old horizontal separators because the sections are cards */
+main + hr {
+    display: none;
+}
+
+/* Adjusts spacing and table text for smaller screens */
+@media (max-width: 600px) {
+    main {
+        margin: 18px auto;
+        padding: 0 12px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    th, td {
+        padding: 8px;
